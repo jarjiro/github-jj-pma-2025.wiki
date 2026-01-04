@@ -14,3 +14,6 @@ Uživatelský zážitek a bezpečnost
 Aplikace dbá na komfort uživatele v jakýchkoliv světelných podmínkách díky plné podpoře tmavého režimu (Dark Mode), který lze nezávisle na systému přepínat přímo v rozhraní.
 
 Proces dokončení objednávky je zabezpečen robustním validačním systémem. Aplikace v reálném čase kontroluje správnost vyplněných údajů (např. validitu e-mailové adresy či povinnost jména), čímž minimalizuje chyby při odesílání. Před finálním potvrzením je uživateli zobrazen přehledný souhrn v dialogovém okně a o úspěšném zpracování je informován pomocí systémových oznámení Toast a Snackbar.
+
+<img width="363" height="655" alt="image" src="https://github.com/user-attachments/assets/e6a98e94-96c5-4fb6-bf22-046eb5123b40" />
+
