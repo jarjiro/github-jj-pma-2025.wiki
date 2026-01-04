@@ -1,4 +1,4 @@
-Konfigurátor 3D tiskáren (MyApplication012)
+
 MyApplication012 je objednávková aplikace pro Android, která slouží jako komplexní interaktivní nástroj pro výběr a personalizaci 3D tiskáren. Aplikace byla navržena s důrazem na uživatelskou přívětivost, vizuální odezvu a plynulé ovládání.
 
 Přehled funkcionality
