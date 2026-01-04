@@ -5,6 +5,7 @@ Funkcionalita a uživatelské rozhraní
 Aplikace poskytuje čisté a minimalistické rozhraní, které uživatele přímo vybízí k interakci. Hlavním cílem je simulovat náhodné rozhodovací procesy:
 
 Inteligentní interakce: Uživatel položí otázku typu „ano/ne“ a systém pomocí algoritmu náhodného výběru vygeneruje jednu z jedenácti osudových odpovědí. Ty jsou pečlivě rozděleny na kladné, neutrální a záporné, aby pokryly celé spektrum možných scénářů.
+
 <img width="377" height="359" alt="image" src="https://github.com/user-attachments/assets/186412a1-6609-4a33-b9bc-d269720af456" />
 
 Validace a automatizace: Aplikace dbá na logiku průchodu – obsahuje kontrolu prázdného vstupu, která uživatele pomocí decentního oznámení (Toast) upozorní na chybějící otázku. Po každém úspěšném „věštění“ navíc automaticky vyčistí vstupní pole, čímž připraví aplikaci pro další dotaz bez zbytečných kroků navíc.
