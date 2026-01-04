@@ -10,5 +10,6 @@ Validace a automatizace: Aplikace dbá na logiku průchodu – obsahuje kontrolu
 
 Technické zpracování
 Responzivní design: Použití ConstraintLayoutu zaručuje, že grafické prvky aplikace (vstupní pole, tlačítko a vizuální odpověď) zůstanou správně zarovnané a vizuálně atraktivní na široké škále zařízení, od malých telefonů až po velké tablety.
+
 Efektivní logika v Kotlinu: K výběru odpovědí je využita kolekce List v kombinaci s výkonným generátorem náhodných čísel z knihovny kotlin.random.Random, což zajišťuje skutečnou nepředvídatelnost výsledků.
 <img width="250" height="213" alt="image" src="https://github.com/user-attachments/assets/62987157-5bf2-449f-81d0-0881898b72d8" />
