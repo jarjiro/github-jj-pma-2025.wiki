@@ -1,5 +1,5 @@
 
-MyApplication012 je objednávková aplikace pro Android, která slouží jako komplexní interaktivní nástroj pro výběr a personalizaci 3D tiskáren. Aplikace byla navržena s důrazem na uživatelskou přívětivost, vizuální odezvu a plynulé ovládání.
+MyApp011 je objednávková aplikace pro Android, která slouží jako komplexní interaktivní nástroj pro výběr a personalizaci 3D tiskáren. Aplikace byla navržena s důrazem na uživatelskou přívětivost, vizuální odezvu a plynulé ovládání.
 
 Přehled funkcionality
 Srdcem aplikace je dynamický konfigurační formulář, který uživatelům umožňuje vybrat si z populárních modelů tiskáren (jako jsou Prusa, Ender, Voron či BambuLab) a doplnit je o nezbytné příslušenství, například manuály, náhradní filamenty nebo servisní sady FastKit. Unikátní vlastností je okamžitá vizuální odezva – jakákoliv změna v konfiguraci se ihned promítne do náhledu produktu.
