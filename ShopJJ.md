@@ -9,7 +9,8 @@ Vstup do aplikace je uvozen krátkým interaktivním AI videem, které uživatel
 Centrální bod aplikace je navržen s důrazem na konverzi a přehlednost:
 -Chytré vyhledávání: Full-textové vyhledávání s funkcí okamžitého smazání dotazu a inteligentním doporučováním produktů na základě klíčových slov.
 -Dynamický Marketing: Reklamní bannery a sekce "Populární produkty" jsou synchronizovány v reálném čase přes Firebase Realtime Database.Kategorizace: Rychlý přístup k segmentům 3D tiskárny, Filamenty a Příslušenství.
--Navigace: Spodní navigační panel je dostupný pouze na úvodní obrazovce pro čistý design. Na ostatních podstránkách jej nahrazuje kontextové tlačítko "Zpět"
+-Navigace: Spodní naviga
+ční panel je dostupný pouze na úvodní obrazovce pro čistý design. Na ostatních podstránkách jej nahrazuje kontextové tlačítko "Zpět"
 ## 🖼️ Detail produktu a interaktivita
 Detailní náhled využívá knihovnu PhotoView pro imerzivní prohlížení:
 -Gesta: Podpora pro pinch-to-zoom a dvojklik pro detailní zkoumání textur (např. kvality tisku).
