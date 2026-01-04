@@ -15,4 +15,5 @@ Modulární UI (Fragmenty): Uživatelské rozhraní je rozděleno do samostatný
 Čistá komunikace přes rozhraní: Namísto přímé závislosti mezi komponentami využívá aplikace vlastní interface OnPlanetSelectedListener. Tím je zajištěno, že fragmenty spolu komunikují skrze aktivitu.
 
 Průvodce Planetami tak představuje ideální technický základ pro jakoukoli aplikaci založenou na prohlížení katalogových dat.
-<img width="274" height="148" alt="image" src="https://github.com/user-attachments/assets/3990a23d-8790-4bfd-a59e-d2e884d160fe" /><img width="257" height="139" alt="image" src="https://github.com/user-attachments/assets/fcfd9cb2-5c2f-4a74-8ea7-b85206d7a602" />
+<img width="257" height="139" alt="image" src="https://github.com/user-attachments/assets/fcfd9cb2-5c2f-4a74-8ea7-b85206d7a602" />
+<img width="274" height="148" alt="image" src="https://github.com/user-attachments/assets/3990a23d-8790-4bfd-a59e-d2e884d160fe" />
